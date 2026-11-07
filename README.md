@@ -1,76 +1,69 @@
-# DeutscheTexte (German texts)
+# DeutscheTexte (deutsche Texte für SPT)
 
-Adds **14,776 German texts**: 9,143 for items and quests, since 1.1.0 **3,114 dialogue lines** of the Storyline Backport (VisitAPI), and since 1.2.0 **2,519 texts that were still English** in a modded SPT 4.1.6 (item descriptions, quest names and texts, objectives).
+*English: German translations for items, quests, objectives and the Storyline Backport dialogues in SPT 4.1.6. Only useful if you play with the German game language.*
 
-## How this mod was made (AI disclosure)
+Bringt **14.776 deutsche Texte** ins Spiel: 9.143 für Gegenstände und Aufgaben, seit 1.1.0 **3.114 Gesprächszeilen** des Storyline Backports (VisitAPI) und seit 1.2.0 **2.519 Texte, die in einem gemoddeten SPT 4.1.6 noch englisch waren** (Gegenstandsbeschreibungen, Aufgabennamen und -texte, Aufgabenziele).
 
-This mod was **programmed by Claude**, an AI assistant made by Anthropic.
-**Kaan was the tester**: Kaan has no programming background, played with the mod
-on SPT 4.1.6, reported what went wrong, and Claude fixed it. No human programmer
-has reviewed the code. It is open source so anyone can check it — if you find a
-bug, please open an [issue](https://github.com/Kaanori/spt-deutschetexte/issues).
+Alle Texte wurden gegen die englischen bzw. russischen Originale gegengelesen; mit 1.2.1 und 1.2.2 wurden rund **3.600 Einträge** verbessert (Sinnfehler, holprige Wort-für-Wort-Übersetzungen, Grammatik, einheitliche Begriffe nach der offiziellen deutschen Spielfassung).
 
-## Requirements
+## Wie diese Mod entstanden ist (KI-Hinweis)
 
-- SPT 4.1.6 (server).
+Diese Mod wurde **von Claude programmiert**, einem KI-Assistenten von Anthropic.
+**Kaan war der Tester**: Kaan kann nicht programmieren, hat mit der Mod auf SPT 4.1.6
+gespielt, gemeldet, was nicht stimmte, und Claude hat es behoben. Kein menschlicher
+Programmierer hat den Code geprüft. Er ist offen, jeder kann ihn ansehen – Fehler bitte als
+[Issue](https://github.com/Kaanori/spt-deutschetexte/issues) melden.
+
+## Voraussetzungen
+
+- SPT 4.1.6 (Server).
 
 ## Installation
 
-1. Download `DeutscheTexte-1.2.2.zip` from the [Releases](https://github.com/Kaanori/spt-deutschetexte/releases) page.
-2. Extract it **into your SPT game folder** (the folder that contains `EscapeFromTarkov.exe`).
-   The ZIP already has the right layout; the mod ends up in `SPT_Runtime/user/mods/DeutscheTexte/`.
-   On Windows, make sure "Extract All" does not add an extra subfolder.
-3. Restart the SPT server.
+1. `DeutscheTexte-1.2.2.zip` von der Seite [Releases](https://github.com/Kaanori/spt-deutschetexte/releases) herunterladen.
+2. **In den SPT-Spielordner** entpacken (der Ordner mit `EscapeFromTarkov.exe`).
+   Das ZIP hat schon den richtigen Aufbau; die Mod landet in `SPT_Runtime/user/mods/DeutscheTexte/`.
+   Unter Windows darauf achten, dass „Alle extrahieren“ keinen zusätzlichen Unterordner anlegt.
+3. Den SPT-Server neu starten.
 
-## Uninstall
+## Deinstallieren
 
-Delete the mod's files from `SPT_Runtime/user/mods/DeutscheTexte/` (settings: `BepInEx/config/` for client mods) and restart the SPT server.
+Die Dateien der Mod aus `SPT_Runtime/user/mods/DeutscheTexte/` löschen und den SPT-Server neu starten.
 
-## Found an odd sentence? Please report it!
+## Komischer Satz gefunden? Bitte melden!
 
-All texts were proofread against the English/Russian originals (1.2.1 and 1.2.2 fixed about 3,600 entries), but with almost 15,000 texts something will still read strangely. If you see a German text in game that sounds odd, is wrong or makes no sense, please open an [issue](https://github.com/Kaanori/spt-deutschetexte/issues) or leave a comment on the Forge page with:
+Bei fast 15.000 Texten liest sich bestimmt noch irgendwo etwas seltsam. Wenn dir im Spiel ein deutscher Text komisch vorkommt, falsch ist oder keinen Sinn ergibt, melde ihn bitte als [Issue](https://github.com/Kaanori/spt-deutschetexte/issues) oder als Kommentar auf der Forge-Seite – mit:
 
-- the text as you saw it (a screenshot is perfect),
-- where it was (item, quest, dialogue with which trader).
+- dem Text, wie du ihn gesehen hast (ein Screenshot ist perfekt),
+- wo er stand (Gegenstand, Aufgabe, Gespräch mit welchem Händler).
 
-Every report helps – thanks!
+Jede Meldung hilft – danke!
 
-## Why a mod and not directly in the database
+## Warum eine Mod und nicht direkt in der Datenbank
 
-The files under `SPT_Data/database` are protected by checksums (`checks.dat`);
-if you change them, the server will no longer start.
+Die Dateien unter `SPT_Data/database` sind mit Prüfsummen (`checks.dat`) geschützt; wer sie ändert, bekommt den Server nicht mehr gestartet.
 
-In addition, SPT loads the language table **lazily**. The mod therefore hooks
-in with a transformer: it only runs once SPT actually reads the German
-language file; before that there would be nothing to add to.
+Außerdem lädt SPT die Sprachtabelle erst **bei Bedarf**. Die Mod klinkt sich deshalb über einen Transformer ein: Er läuft erst, wenn SPT die deutsche Sprachdatei wirklich liest – vorher gäbe es nichts zu ergänzen.
 
-## Origin of the texts
+## Herkunft der Texte
 
-The texts are **self-made**: translated into German from the English names and
-descriptions with custom Python scripts and then merged into one file.
+Die Texte sind **selbst erstellt**: aus den englischen Namen und Beschreibungen ins Deutsche übersetzt und in einer Datei zusammengeführt. Aus der deutschen Sprachdatei des Spiels wurde **nichts** übernommen und aus keiner anderen Übersetzungsmod kopiert. Übersetzt und gegengelesen wurde mit Hilfe eines KI-Assistenten (Claude).
 
-**Nothing** was taken from the game's German language file and nothing was
-copied from another translation mod. The scripts themselves no longer exist;
-their result, `texte-ge.json`, has been kept.
+## Story-Gespräche (seit 1.1.0)
 
-For classification see LICENSES.md, section 2.3.
+Seit 1.1.0 enthält die Mod deutsche Übersetzungen aller **3.114 Gesprächszeilen** des Pakets *Storyline Backport* für **VisitAPI** (Händlergespräche, Erzählungen, Sprüche). Die englischen Originale gehören ihren Autoren – aller Dank für Geschichte, Figuren und Texte geht an sie; diese Mod ergänzt nur die deutsche Fassung.
 
-## Storyline dialogues (1.1.0)
+- Sie erscheinen nur, wenn VisitAPI mit dem Storyline-Paket installiert ist; sonst bleiben die Einträge einfach ungenutzt.
+- VisitAPI füllt nur fehlende Texte auf, diese Mod setzt sie – die deutsche Fassung gewinnt also unabhängig von der Ladereihenfolge. Die Storyline-Dateien selbst werden nicht verändert.
+- Namen von Personen, Karten, Fraktionen und Waffen bleiben englisch, wie in der deutschen Spielfassung. Derber Ton bleibt derb.
 
-Since 1.1.0 the mod also contains German translations of all **3,114 dialogue lines** of the *Storyline Backport* pack for **VisitAPI** (trader conversations, narrations, jokes). The English originals belong to their authors – all credit for the story, characters and writing goes to them; this mod only adds the German translation.
+## Fehlende Texte (seit 1.2.0)
 
-- They only show up if VisitAPI with the Storyline pack is installed; without it the extra entries are simply unused.
-- VisitAPI only fills in texts that are still missing, while this mod sets them, so the German version wins regardless of load order. The Storyline files themselves are not changed.
-- Names of people, maps, factions and weapons stay in English, as in the German version of the game. The translation was done with the help of an AI assistant (Claude).
+Seit 1.2.0 füllt die Mod außerdem **2.519 Texte** auf, die in der deutschen Sprachtabelle eines gemoddeten SPT 4.1.6 noch englisch waren (gefunden durch Vergleich der englischen und deutschen Tabelle, die der Server schickt): Gegenstandsbeschreibungen (z. B. Definitive Weapon Variants, WTT-Gegenstände und Kleidung), Aufgabennamen, -beschreibungen und -meldungen sowie Aufgabenziele. Texte von Mods, die du nicht installiert hast, bleiben einfach ungenutzt. Die Originaltexte gehören ihren Autoren.
 
-## Missing texts (1.2.0)
+## Aufbau der Datei
 
-Since 1.2.0 the mod also fills in **2,519 texts that were still English** in the German language table of a modded SPT 4.1.6 (found by comparing the English and German tables the server sends): item descriptions (e.g. Definitive Weapon Variants, WTT items and clothing), quest names, quest descriptions and messages, and objectives. Texts of mods you don't have installed are simply unused. All credit for the original texts goes to their authors; this mod only adds German translations (made with the help of an AI assistant, Claude). Names of weapons, ammo, brands and people stay in English, as in the German version of the game.
-
-## File layout
-
-`texte-ge.json` is a flat mapping from key to text. The keys are the ones SPT
-uses, i.e. template ID plus field name:
+`texte-ge.json` ist eine flache Zuordnung von Schlüssel zu Text. Die Schlüssel sind die von SPT, also Vorlagen-ID plus Feldname:
 
 ```json
 {
@@ -79,32 +72,30 @@ uses, i.e. template ID plus field name:
 }
 ```
 
-Common field names are `Name`, `ShortName` and `Description`.
+Übliche Feldnamen sind `Name`, `ShortName` und `Description`.
 
-You can add your own entries directly to the installed file at
-`SPT_Runtime/user/mods/DeutscheTexte/texte-ge.json`. Rebuilding with
-`--install` does **not** overwrite it if it already exists.
+Eigene Einträge kannst du direkt in der installierten Datei `SPT_Runtime/user/mods/DeutscheTexte/texte-ge.json` ergänzen (beim Update wird sie ersetzt – vorher sichern).
 
-## Building from source
+## Selbst bauen
 
-Needs the .NET 10 SDK and an SPT 4.1.6 installation to build against.
+Braucht das .NET-10-SDK und eine SPT-4.1.6-Installation.
 
 ```bash
-./build.sh             # Linux: build only
-./build.sh --install   # build and copy into the game folder
+./build.sh             # Linux: nur bauen
+./build.sh --install   # bauen und in den Spielordner kopieren
 ```
 ```powershell
 .\build.ps1            # Windows
 .\build.ps1 -Install
 ```
 
-The game folder is set in `Directory.Build.props` (Windows default `C:/SPT`)
-or via the environment variable `SPT_DIR`.
+Der Spielordner steht in `Directory.Build.props` (Windows-Standard `C:/SPT`)
+oder in der Umgebungsvariable `SPT_DIR`.
 
-## Support
+## Hilfe
 
-Bugs and questions: [GitHub issues](https://github.com/Kaanori/spt-deutschetexte/issues).
+Fehler und Fragen: [GitHub-Issues](https://github.com/Kaanori/spt-deutschetexte/issues).
 
-## License
+## Lizenz
 
-MIT — see [LICENSE](LICENSE).
+MIT – siehe [LICENSE](LICENSE).

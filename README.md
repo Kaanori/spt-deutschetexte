@@ -16,7 +16,7 @@ bug, please open an [issue](https://github.com/Kaanori/spt-deutschetexte/issues)
 
 ## Installation
 
-1. Download `DeutscheTexte-1.2.0.zip` from the [Releases](https://github.com/Kaanori/spt-deutschetexte/releases) page.
+1. Download `DeutscheTexte-1.2.2.zip` from the [Releases](https://github.com/Kaanori/spt-deutschetexte/releases) page.
 2. Extract it **into your SPT game folder** (the folder that contains `EscapeFromTarkov.exe`).
    The ZIP already has the right layout; the mod ends up in `SPT_Runtime/user/mods/DeutscheTexte/`.
    On Windows, make sure "Extract All" does not add an extra subfolder.
@@ -25,6 +25,15 @@ bug, please open an [issue](https://github.com/Kaanori/spt-deutschetexte/issues)
 ## Uninstall
 
 Delete the mod's files from `SPT_Runtime/user/mods/DeutscheTexte/` (settings: `BepInEx/config/` for client mods) and restart the SPT server.
+
+## Found an odd sentence? Please report it!
+
+All texts were proofread against the English/Russian originals (1.2.1 and 1.2.2 fixed about 3,600 entries), but with almost 15,000 texts something will still read strangely. If you see a German text in game that sounds odd, is wrong or makes no sense, please open an [issue](https://github.com/Kaanori/spt-deutschetexte/issues) or leave a comment on the Forge page with:
+
+- the text as you saw it (a screenshot is perfect),
+- where it was (item, quest, dialogue with which trader).
+
+Every report helps – thanks!
 
 ## Why a mod and not directly in the database
 

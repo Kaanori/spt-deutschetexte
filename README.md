@@ -98,4 +98,4 @@ Fehler und Fragen: [GitHub-Issues](https://github.com/Kaanori/spt-deutschetexte/
 
 ## Lizenz
 
-MIT – siehe [LICENSE](LICENSE).
+MIT – siehe [LICENSE](https://github.com/Kaanori/spt-deutschetexte/blob/main/LICENSE).

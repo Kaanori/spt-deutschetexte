@@ -2,7 +2,7 @@
 
 *English: German translations for items, quests, objectives and the Storyline Backport dialogues in SPT 4.1.6. Only useful if you play with the German game language.*
 
-Bringt **14.776 deutsche Texte** ins Spiel: 9.143 für Gegenstände und Aufgaben, seit 1.1.0 **3.114 Gesprächszeilen** des Storyline Backports (VisitAPI) und seit 1.2.0 **2.519 Texte, die in einem gemoddeten SPT 4.1.6 noch englisch waren** (Gegenstandsbeschreibungen, Aufgabennamen und -texte, Aufgabenziele).
+Bringt **14.776 deutsche Texte** ins Spiel: 9.143 für Gegenstände und Aufgaben, seit 1.1.0 **3.114 Gesprächszeilen** des Storyline Backports (VisitAPI) und seit 1.2.0 **2.519 Texte, die in einem gemoddeten SPT 4.1.6 noch englisch waren** (Gegenstandsbeschreibungen, Aufgabennamen und -texte, Aufgabenziele). Welche Mods mitübersetzt werden, steht unter [Kompatible Mods](#kompatible-mods--diese-werden-mitübersetzt).
 
 Alle Texte wurden gegen die englischen bzw. russischen Originale gegengelesen; mit 1.2.1 und 1.2.2 wurden rund **3.600 Einträge** verbessert (Sinnfehler, holprige Wort-für-Wort-Übersetzungen, Grammatik, einheitliche Begriffe nach der offiziellen deutschen Spielfassung).
 
@@ -60,6 +60,28 @@ Seit 1.1.0 enthält die Mod deutsche Übersetzungen aller **3.114 Gesprächszeil
 ## Fehlende Texte (seit 1.2.0)
 
 Seit 1.2.0 füllt die Mod außerdem **2.519 Texte** auf, die in der deutschen Sprachtabelle eines gemoddeten SPT 4.1.6 noch englisch waren (gefunden durch Vergleich der englischen und deutschen Tabelle, die der Server schickt): Gegenstandsbeschreibungen (z. B. Definitive Weapon Variants, WTT-Gegenstände und Kleidung), Aufgabennamen, -beschreibungen und -meldungen sowie Aufgabenziele. Texte von Mods, die du nicht installiert hast, bleiben einfach ungenutzt. Die Originaltexte gehören ihren Autoren.
+
+## Kompatible Mods – diese werden mitübersetzt
+
+Außer dem Grundspiel enthält die Mod deutsche Texte für Inhalte dieser Mods (Stand: SPT 4.1.6, November 2026; Anzahl der Texte in Klammern). Ist eine Mod nicht installiert, bleiben ihre Texte einfach ungenutzt – nichts geht kaputt.
+
+| Mod | Was übersetzt ist |
+|---|---|
+| **Storyline Backport** für **VisitAPI** (≈ 3.300) | alle Gesprächszeilen, Story-Aufgaben und ihre Ziele |
+| **Definitive Weapon Variants** (≈ 780) | Waffen- und Teilenamen, Beschreibungen |
+| **WTT – Artem** (≈ 390) | Gegenstände und Aufgaben |
+| **WTT – Content Backport** (≈ 290) | Gegenstände, Kleidung, Aufgaben |
+| **Russian SF Pack** (≈ 110) | Ausrüstung |
+| **Quest Backport** (≈ 90) | Aufgaben und Ziele |
+| **Epic's All In One** (≈ 75) | Gegenstände und Aufgaben |
+| **Leg Armor** (≈ 45) | Beinpanzerung |
+| **WTT – Armory** (≈ 15) | Gegenstände |
+| Karten-Backports von **Manimal**: Interchange, Icebreaker, Lighthouse, Labs Boiler (≈ 40) | Aufgaben und Orte |
+| kleinere: **AK Resonant**, **Ref Friendly Quests**, **Gilded Key Storage**, **Hideout Backport**, **NATO Quartermaster**, **Load Ammo Anim**, **BlackDiv**, **Keymaster**, **CS Gas** (je 1–9) | einzelne Gegenstände/Aufgaben |
+
+Dazu kommen rund 670 **Oberflächentexte des Spiels** (Arena, Händler, Versteck, Fehlermeldungen …), die in der deutschen Sprachtabelle von SPT fehlten.
+
+Andere Fassungen dieser Mods können neue Texte haben, die hier noch fehlen – dann erscheinen diese einfach englisch. Bitte melden, dann kommen sie dazu.
 
 ## Aufbau der Datei
 

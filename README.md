@@ -1,123 +1,95 @@
-# DeutscheTexte (deutsche Texte für SPT)
+# DeutscheTexte (German texts for SPT)
 
-*English: German translations for items, quests, objectives and the Storyline Backport dialogues in SPT 4.1.6. Only useful if you play with the German game language.*
+German translations for **SPT 5.0**: about **13,200 texts** (items, menus, content of other mods), **3,400 quest texts** (names, objectives, messages) and **all 4,757 lines of the trader conversations**, which SPT 5.0 only ships in English. Only useful if you play with the German game language.
 
-Bringt **14.776 deutsche Texte** ins Spiel: 9.143 für Gegenstände und Aufgaben, seit 1.1.0 **3.114 Gesprächszeilen** des Storyline Backports (VisitAPI) und seit 1.2.0 **2.519 Texte, die in einem gemoddeten SPT 4.1.6 noch englisch waren** (Gegenstandsbeschreibungen, Aufgabennamen und -texte, Aufgabenziele). Welche Mods mitübersetzt werden, steht unter [Kompatible Mods](#kompatible-mods--diese-werden-mitübersetzt).
+> **Auf Deutsch:** Die Mod bringt deutsche Texte in SPT 5.0 – Gegenstände, Aufgaben, Menüs und sämtliche Händlergespräche, die es im Spiel sonst nur auf Englisch gibt. Komischer Satz gefunden? Bitte als [Issue](https://github.com/Kaanori/spt-deutschetexte/issues) oder als Kommentar auf der Forge-Seite melden, am besten mit Screenshot und der Stelle (Gegenstand, Aufgabe, Gespräch mit welchem Händler). Jede Meldung hilft – danke!
 
-Alle Texte wurden gegen die englischen bzw. russischen Originale gegengelesen; mit 1.2.1 und 1.2.2 wurden rund **3.600 Einträge** verbessert (Sinnfehler, holprige Wort-für-Wort-Übersetzungen, Grammatik, einheitliche Begriffe nach der offiziellen deutschen Spielfassung).
+## How this mod was made (AI disclosure)
 
-## Wie diese Mod entstanden ist (KI-Hinweis)
+This mod was **programmed by Claude**, an AI assistant made by Anthropic.
+**Kaan was the tester**: Kaan has no programming background, played with the mod
+on SPT 5.0.0, reported what went wrong, and Claude fixed it. No human programmer
+has reviewed the code. It is open source so anyone can check it — if you find a
+bug, please open an [issue](https://github.com/Kaanori/spt-deutschetexte/issues).
 
-Diese Mod wurde **von Claude programmiert**, einem KI-Assistenten von Anthropic.
-**Kaan war der Tester**: Kaan kann nicht programmieren, hat mit der Mod auf SPT 4.1.6
-gespielt, gemeldet, was nicht stimmte, und Claude hat es behoben. Kein menschlicher
-Programmierer hat den Code geprüft. Er ist offen, jeder kann ihn ansehen – Fehler bitte als
-[Issue](https://github.com/Kaanori/spt-deutschetexte/issues) melden.
+## Requirements
 
-## Voraussetzungen
-
-- SPT 4.1.6 (Server).
+- SPT 5.0.0 (server). This version does not run on SPT 4.1 - see the older releases for that.
 
 ## Installation
 
-1. `DeutscheTexte-1.2.2.zip` von der Seite [Releases](https://github.com/Kaanori/spt-deutschetexte/releases) herunterladen.
-2. **In den SPT-Spielordner** entpacken (der Ordner mit `EscapeFromTarkov.exe`).
-   Das ZIP hat schon den richtigen Aufbau; die Mod landet in `SPT_Runtime/user/mods/DeutscheTexte/`.
-   Unter Windows darauf achten, dass „Alle extrahieren“ keinen zusätzlichen Unterordner anlegt.
-3. Den SPT-Server neu starten.
+1. Download `DeutscheTexte-2.0.0.zip` from the [Releases](https://github.com/Kaanori/spt-deutschetexte/releases) page.
+2. Extract it **into your SPT game folder** (the folder that contains `EscapeFromTarkov.exe`).
+   The ZIP already has the right layout; the mod ends up in `SPT_Runtime/user/mods/DeutscheTexte/`.
+   On Windows, make sure "Extract All" does not add an extra subfolder.
+3. Restart the SPT server.
 
-## Deinstallieren
+## Uninstall
 
-Die Dateien der Mod aus `SPT_Runtime/user/mods/DeutscheTexte/` löschen und den SPT-Server neu starten.
+Delete the mod's files from `SPT_Runtime/user/mods/DeutscheTexte/` (settings: `BepInEx/config/` for client mods) and restart the SPT server.
 
-## Komischer Satz gefunden? Bitte melden!
+## What it does
 
-Bei fast 15.000 Texten liest sich bestimmt noch irgendwo etwas seltsam. Wenn dir im Spiel ein deutscher Text komisch vorkommt, falsch ist oder keinen Sinn ergibt, melde ihn bitte als [Issue](https://github.com/Kaanori/spt-deutschetexte/issues) oder als Kommentar auf der Forge-Seite – mit:
+- **Conversations:** in SPT 5.0 the German version of every trader conversation is a copy of the English one. The mod replaces it with a real translation.
+- **Missing and wrong texts:** many German texts of the game are still English, outdated or badly translated. The mod fills in and corrects them.
+- **Other mods:** about 2,000 texts belong to content of other mods (see below).
 
-- dem Text, wie du ihn gesehen hast (ein Screenshot ist perfekt),
-- wo er stand (Gegenstand, Aufgabe, Gespräch mit welchem Händler).
+Names of people, maps, factions and weapons stay English, as in the game's own German version. Rough language stays rough.
 
-Jede Meldung hilft – danke!
+## Found a strange sentence? Please report it
 
-## Warum eine Mod und nicht direkt in der Datenbank
+With this many texts, something will still read oddly. Please open an [issue](https://github.com/Kaanori/spt-deutschetexte/issues) or leave a comment on the Forge page with the text as you saw it (a screenshot is perfect) and where it was (item, quest, conversation with which trader).
 
-Die Dateien unter `SPT_Data/database` sind mit Prüfsummen (`checks.dat`) geschützt; wer sie ändert, bekommt den Server nicht mehr gestartet.
+## Why a mod and not a database edit
 
-Außerdem lädt SPT die Sprachtabelle erst **bei Bedarf**. Die Mod klinkt sich deshalb über einen Transformer ein: Er läuft erst, wenn SPT die deutsche Sprachdatei wirklich liest – vorher gäbe es nichts zu ergänzen.
+The files under `SPT_Data/database` are protected by checksums (`checks.dat`); if you change them, the server no longer starts. SPT also loads the language table only when it is needed, so the mod adds its texts at exactly that moment. The conversations are replaced in memory while the server starts. No game or server file is changed.
 
-## Herkunft der Texte
+## Where the texts come from
 
-Die Texte sind **selbst erstellt**: aus den englischen Namen und Beschreibungen ins Deutsche übersetzt und in einer Datei zusammengeführt. Aus der deutschen Sprachdatei des Spiels wurde **nichts** übernommen und aus keiner anderen Übersetzungsmod kopiert. Übersetzt und gegengelesen wurde mit Hilfe eines KI-Assistenten (Claude).
+The translations were made from the English originals with the help of an AI assistant (Claude). For texts that already had a German version in the game, that version was checked and corrected where it was wrong or unclear. Nothing was copied from other translation mods. The original texts belong to their authors.
 
-## Story-Gespräche (seit 1.1.0)
+## Other mods whose content is translated
 
-Seit 1.1.0 enthält die Mod deutsche Übersetzungen aller **3.114 Gesprächszeilen** des Pakets *Storyline Backport* für **VisitAPI** (Händlergespräche, Erzählungen, Sprüche). Die englischen Originale gehören ihren Autoren – aller Dank für Geschichte, Figuren und Texte geht an sie; diese Mod ergänzt nur die deutsche Fassung.
+These texts were made for the SPT 4.1 versions of the mods. If a mod is not installed, or has no SPT 5.0 version, its texts are simply not used.
 
-- Sie erscheinen nur, wenn VisitAPI mit dem Storyline-Paket installiert ist; sonst bleiben die Einträge einfach ungenutzt.
-- VisitAPI füllt nur fehlende Texte auf, diese Mod setzt sie – die deutsche Fassung gewinnt also unabhängig von der Ladereihenfolge. Die Storyline-Dateien selbst werden nicht verändert.
-- Namen von Personen, Karten, Fraktionen und Waffen bleiben englisch, wie in der deutschen Spielfassung. Derber Ton bleibt derb.
+Definitive Weapon Variants, WTT – Artem, WTT – Content Backport, WTT – Armory, Russian SF Pack, Quest Backport, Epic's All In One, Leg Armor, map backports by Manimal, and single items or quests of AK Resonant, Ref Friendly Quests, Gilded Key Storage, Hideout Backport, NATO Quartermaster, Load Ammo Anim, BlackDiv, Keymaster and CS Gas.
 
-## Fehlende Texte (seit 1.2.0)
+Newer versions of these mods can contain texts that are missing here; those appear in English.
 
-Seit 1.2.0 füllt die Mod außerdem **2.519 Texte** auf, die in der deutschen Sprachtabelle eines gemoddeten SPT 4.1.6 noch englisch waren (gefunden durch Vergleich der englischen und deutschen Tabelle, die der Server schickt): Gegenstandsbeschreibungen (z. B. Definitive Weapon Variants, WTT-Gegenstände und Kleidung), Aufgabennamen, -beschreibungen und -meldungen sowie Aufgabenziele. Texte von Mods, die du nicht installiert hast, bleiben einfach ungenutzt. Die Originaltexte gehören ihren Autoren.
+## File layout
 
-## Kompatible Mods – diese werden mitübersetzt
-
-Außer dem Grundspiel enthält die Mod deutsche Texte für Inhalte dieser Mods (Stand: SPT 4.1.6, November 2026; Anzahl der Texte in Klammern). Ist eine Mod nicht installiert, bleiben ihre Texte einfach ungenutzt – nichts geht kaputt.
-
-| Mod | Was übersetzt ist |
-|---|---|
-| **Storyline Backport** für **VisitAPI** (≈ 3.300) | alle Gesprächszeilen, Story-Aufgaben und ihre Ziele |
-| **Definitive Weapon Variants** (≈ 780) | Waffen- und Teilenamen, Beschreibungen |
-| **WTT – Artem** (≈ 390) | Gegenstände und Aufgaben |
-| **WTT – Content Backport** (≈ 290) | Gegenstände, Kleidung, Aufgaben |
-| **Russian SF Pack** (≈ 110) | Ausrüstung |
-| **Quest Backport** (≈ 90) | Aufgaben und Ziele |
-| **Epic's All In One** (≈ 75) | Gegenstände und Aufgaben |
-| **Leg Armor** (≈ 45) | Beinpanzerung |
-| **WTT – Armory** (≈ 15) | Gegenstände |
-| Karten-Backports von **Manimal**: Interchange, Icebreaker, Lighthouse, Labs Boiler (≈ 40) | Aufgaben und Orte |
-| kleinere: **AK Resonant**, **Ref Friendly Quests**, **Gilded Key Storage**, **Hideout Backport**, **NATO Quartermaster**, **Load Ammo Anim**, **BlackDiv**, **Keymaster**, **CS Gas** (je 1–9) | einzelne Gegenstände/Aufgaben |
-
-Dazu kommen rund 670 **Oberflächentexte des Spiels** (Arena, Händler, Versteck, Fehlermeldungen …), die in der deutschen Sprachtabelle von SPT fehlten.
-
-Andere Fassungen dieser Mods können neue Texte haben, die hier noch fehlen – dann erscheinen diese einfach englisch. Bitte melden, dann kommen sie dazu.
-
-## Aufbau der Datei
-
-`texte-ge.json` ist eine flache Zuordnung von Schlüssel zu Text. Die Schlüssel sind die von SPT, also Vorlagen-ID plus Feldname:
+- `texte-ge.json` – items, menus and more. The keys are SPT's own: template id plus field name.
+- `aufgaben-ge.json` – the texts SPT 5.0 stores with each quest (names, objectives, messages, notes).
+- `gespraeche-ge.json` – conversations. The key is the id of the line.
 
 ```json
 {
-  "544fb25a4bdc2dfb738b4567 ShortName": "Verband",
-  "5580239d4bdc2de7118b4583 Description": "Eine schwere Mündungsbremse …"
+  "544fb25a4bdc2dfb738b4567 ShortName": "Verband"
 }
 ```
 
-Übliche Feldnamen sind `Name`, `ShortName` und `Description`.
+You can add your own entries to the installed files in `SPT_Runtime/user/mods/DeutscheTexte/`. An update replaces them, so keep a copy.
 
-Eigene Einträge kannst du direkt in der installierten Datei `SPT_Runtime/user/mods/DeutscheTexte/texte-ge.json` ergänzen (beim Update wird sie ersetzt – vorher sichern).
+## Building from source
 
-## Selbst bauen
-
-Braucht das .NET-10-SDK und eine SPT-4.1.6-Installation.
+Needs the .NET 10 SDK and an SPT 5.0.0 installation (the server DLLs are referenced from there).
 
 ```bash
-./build.sh             # Linux: nur bauen
-./build.sh --install   # bauen und in den Spielordner kopieren
+./build.sh             # Linux: build only
+./build.sh --install   # build and copy into the game folder
 ```
 ```powershell
 .\build.ps1            # Windows
 .\build.ps1 -Install
 ```
 
-Der Spielordner steht in `Directory.Build.props` (Windows-Standard `C:/SPT`)
-oder in der Umgebungsvariable `SPT_DIR`.
+The game folder is set in `Directory.Build.props` (Windows default `C:/SPT`)
+or via the environment variable `SPT_DIR`.
 
-## Hilfe
+## Support
 
-Fehler und Fragen: [GitHub-Issues](https://github.com/Kaanori/spt-deutschetexte/issues).
+Bugs and questions: [GitHub issues](https://github.com/Kaanori/spt-deutschetexte/issues).
 
-## Lizenz
+## License
 
-MIT – siehe [LICENSE](https://github.com/Kaanori/spt-deutschetexte/blob/main/LICENSE).
+MIT — see [LICENSE](https://github.com/Kaanori/spt-deutschetexte/blob/main/LICENSE).

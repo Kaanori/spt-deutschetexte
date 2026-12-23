@@ -4,14 +4,13 @@
     <TargetFramework>net10.0</TargetFramework>
     <AssemblyName>DeutscheTexte</AssemblyName>
     <RootNamespace>DeutscheTexte</RootNamespace>
-    <Version>1.2.2</Version>
+    <Version>2.0.0</Version>
     <LangVersion>latest</LangVersion>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
-    <SptDir Condition="'$(SptDir)' == ''">/mnt/nvmegames/Games/SPT-416/SPT_Runtime</SptDir>
   </PropertyGroup>
 
   <ItemGroup>

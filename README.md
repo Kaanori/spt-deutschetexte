@@ -1,8 +1,25 @@
 # DeutscheTexte (German texts for SPT)
 
-German translations for **SPT 5.0**: about **13,200 texts** (items, menus, content of other mods), **3,400 quest texts** (names, objectives, messages) and **all 4,757 lines of the trader conversations**, which SPT 5.0 only ships in English. Only useful if you play with the German game language.
+**Proper German for SPT 5.0**, including all trader conversations, which SPT 5.0 only ships in English. Only useful if you play with the German game language.
 
 > **Auf Deutsch:** Die Mod bringt deutsche Texte in SPT 5.0 – Gegenstände, Aufgaben, Menüs und sämtliche Händlergespräche, die es im Spiel sonst nur auf Englisch gibt. Komischer Satz gefunden? Bitte als [Issue](https://github.com/Kaanori/spt-deutschetexte/issues) oder als Kommentar auf der Forge-Seite melden, am besten mit Screenshot und der Stelle (Gegenstand, Aufgabe, Gespräch mit welchem Händler). Jede Meldung hilft – danke!
+
+## What is translated
+
+| Part | Amount | What it covers |
+|---|---|---|
+| 💬 **Trader conversations** | all 4,757 lines | In SPT 5.0 the German version is a copy of the English one. The mod replaces it with a real translation |
+| 📜 **Quests** | 3,400 texts | Names, objectives and messages |
+| 🎒 **Items, menus and more** | about 13,200 texts | Missing, outdated or badly translated texts of the game are filled in and corrected |
+| 🧩 **Other mods** | about 2,000 texts | Content of other mods, see the list below |
+
+Names of people, maps, factions and weapons stay English, as in the game's own German version. Rough language stays rough.
+
+## Found a strange sentence? Please report it
+
+With this many texts, something will still read oddly. Please open an [issue](https://github.com/Kaanori/spt-deutschetexte/issues) or leave a comment on the Forge page with the text as you saw it (a screenshot is perfect) and where it was (item, quest, conversation with which trader).
+
+---
 
 ## How this mod was made (AI disclosure)
 
@@ -28,39 +45,31 @@ bug, please open an [issue](https://github.com/Kaanori/spt-deutschetexte/issues)
 
 Delete the mod's files from `SPT_Runtime/user/mods/DeutscheTexte/` (settings: `BepInEx/config/` for client mods) and restart the SPT server.
 
-## What it does
-
-- **Conversations:** in SPT 5.0 the German version of every trader conversation is a copy of the English one. The mod replaces it with a real translation.
-- **Missing and wrong texts:** many German texts of the game are still English, outdated or badly translated. The mod fills in and corrects them.
-- **Other mods:** about 2,000 texts belong to content of other mods (see below).
-
-Names of people, maps, factions and weapons stay English, as in the game's own German version. Rough language stays rough.
-
-## Found a strange sentence? Please report it
-
-With this many texts, something will still read oddly. Please open an [issue](https://github.com/Kaanori/spt-deutschetexte/issues) or leave a comment on the Forge page with the text as you saw it (a screenshot is perfect) and where it was (item, quest, conversation with which trader).
-
-## Why a mod and not a database edit
-
-The files under `SPT_Data/database` are protected by checksums (`checks.dat`); if you change them, the server no longer starts. SPT also loads the language table only when it is needed, so the mod adds its texts at exactly that moment. The conversations are replaced in memory while the server starts. No game or server file is changed.
-
-## Where the texts come from
-
-The translations were made from the English originals with the help of an AI assistant (Claude). For texts that already had a German version in the game, that version was checked and corrected where it was wrong or unclear. Nothing was copied from other translation mods. The original texts belong to their authors.
+---
 
 ## Other mods whose content is translated
 
 These texts were made for the SPT 4.1 versions of the mods. If a mod is not installed, or has no SPT 5.0 version, its texts are simply not used.
 
-Definitive Weapon Variants, WTT – Artem, WTT – Content Backport, WTT – Armory, Russian SF Pack, Quest Backport, Epic's All In One, Leg Armor, map backports by Manimal, and single items or quests of AK Resonant, Ref Friendly Quests, Gilded Key Storage, Hideout Backport, NATO Quartermaster, Load Ammo Anim, BlackDiv, Keymaster and CS Gas.
+- **Weapons and gear:** Definitive Weapon Variants, WTT – Artem, WTT – Content Backport, WTT – Armory, Russian SF Pack, Epic's All In One, Leg Armor
+- **Quests and maps:** Quest Backport, map backports by Manimal
+- **Single items or quests of:** AK Resonant, Ref Friendly Quests, Gilded Key Storage, Hideout Backport, NATO Quartermaster, Load Ammo Anim, BlackDiv, Keymaster and CS Gas
 
 Newer versions of these mods can contain texts that are missing here; those appear in English.
 
-## File layout
+## Where the texts come from
 
-- `texte-ge.json` – items, menus and more. The keys are SPT's own: template id plus field name.
-- `aufgaben-ge.json` – the texts SPT 5.0 stores with each quest (names, objectives, messages, notes).
-- `gespraeche-ge.json` – conversations. The key is the id of the line.
+The translations were made from the English originals with the help of an AI assistant (Claude). For texts that already had a German version in the game, that version was checked and corrected where it was wrong or unclear. Nothing was copied from other translation mods. The original texts belong to their authors.
+
+## Add your own texts
+
+The files are in `SPT_Runtime/user/mods/DeutscheTexte/`. An update replaces them, so keep a copy.
+
+| File | Content | Key |
+|---|---|---|
+| `texte-ge.json` | Items, menus and more | SPT's own: template id plus field name |
+| `aufgaben-ge.json` | The texts SPT 5.0 stores with each quest (names, objectives, messages, notes) | The quest's text ids |
+| `gespraeche-ge.json` | Conversations | The id of the line |
 
 ```json
 {
@@ -68,7 +77,9 @@ Newer versions of these mods can contain texts that are missing here; those appe
 }
 ```
 
-You can add your own entries to the installed files in `SPT_Runtime/user/mods/DeutscheTexte/`. An update replaces them, so keep a copy.
+## Why a mod and not a database edit
+
+The files under `SPT_Data/database` are protected by checksums (`checks.dat`); if you change them, the server no longer starts. SPT also loads the language table only when it is needed, so the mod adds its texts at exactly that moment. The conversations are replaced in memory while the server starts. No game or server file is changed.
 
 ## Building from source
 
